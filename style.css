@@ -14,3 +14,70 @@
 #view[data-page="about"] .page-head,#view[data-page="story"] .page-head,#view[data-page="careers"] .page-head,#view[data-page="development"] .page-head,#view[data-page="people-organisation"] .page-head,#view[data-page="beyond-engagement"] .page-head,#view[data-page="leadership"] .page-head,#view[data-page="insights"] .page-head,#view[data-page="leading-through-complexity"] .page-head,#view[data-page="services"] .page-head,#view[data-page="business-enablement"] .page-head,#view[data-page="strategic-solutions"] .page-head{background:linear-gradient(90deg,#0f2b44 0%,rgba(15,43,68,.96) 35%,rgba(15,43,68,.68) 68%,rgba(15,43,68,.35) 100%),var(--page-photo) center 42%/cover no-repeat}
 @media(max-width:980px){.hero-art{inset:0;background:linear-gradient(90deg,rgba(15,43,68,.97),rgba(15,43,68,.7) 65%,rgba(15,43,68,.4)),url("assets/images/strategy.webp") 60% center/cover no-repeat}}
 @media(max-width:620px){.hero-art{background:linear-gradient(90deg,rgba(15,43,68,.95),rgba(15,43,68,.78)),url("assets/images/strategy.webp") 60% center/cover no-repeat}.photo-band{background:linear-gradient(90deg,rgba(15,43,68,.95),rgba(15,43,68,.72)),url("assets/images/careers.webp") center/cover no-repeat}}
+
+
+/* Topic-specific photography — v0.1.2 */
+.card-art[href="#business-enablement"]{background:url("assets/images/enablement.webp") center/cover no-repeat}
+.card-art[href="#business-enablement"]:after{display:none}
+.card-art[href="#people-organisation"]{background:url("assets/images/collaboration.webp") center/cover no-repeat}
+.card-art[href="#people-organisation"]:after{display:none}
+.card-art[href="#digital-transformation"]{background:url("assets/images/digital.webp") center/cover no-repeat}
+.card-art[href="#digital-transformation"]:after{display:none}
+.card-art[href="#strategic-solutions"]{background:url("assets/images/strategic.webp") center/cover no-repeat}
+.card-art[href="#strategic-solutions"]:after{display:none}
+.card-art[href="#leading-through-complexity"]{background:url("assets/images/conference.webp") center/cover no-repeat}
+.card-art[href="#leading-through-complexity"]:after{display:none}
+.card-art[href="#beyond-engagement"]{background:url("assets/images/development.webp") center/cover no-repeat}
+.card-art[href="#beyond-engagement"]:after{display:none}
+.card-art[href="#digital-ambition"]{background:url("assets/images/workshop.webp") center/cover no-repeat}
+.card-art[href="#digital-ambition"]:after{display:none}
+.card-art[href="#sustainability"]{background:url("assets/images/sustainability.webp") center/cover no-repeat}
+.card-art[href="#sustainability"]:after{display:none}
+.card-art[href="#responsible-business"]{background:url("assets/images/responsibility.webp") center/cover no-repeat}
+.card-art[href="#responsible-business"]:after{display:none}
+.card-art[href="#community"]{background:url("assets/images/community.webp") center/cover no-repeat}
+.card-art[href="#community"]:after{display:none}
+#view[data-page="about"]{--page-photo:url("assets/images/headquarters.webp")}
+#view[data-page="about"] .page-head{background:linear-gradient(90deg,#0f2b44 0%,rgba(15,43,68,.96) 35%,rgba(15,43,68,.76) 68%,rgba(15,43,68,.45) 100%),var(--page-photo) center 42%/cover no-repeat}
+#view[data-page="story"]{--page-photo:url("assets/images/headquarters.webp")}
+#view[data-page="story"] .page-head{background:linear-gradient(90deg,#0f2b44 0%,rgba(15,43,68,.96) 35%,rgba(15,43,68,.76) 68%,rgba(15,43,68,.45) 100%),var(--page-photo) center 42%/cover no-repeat}
+#view[data-page="careers"]{--page-photo:url("assets/images/careers.webp")}
+#view[data-page="careers"] .page-head{background:linear-gradient(90deg,#0f2b44 0%,rgba(15,43,68,.96) 35%,rgba(15,43,68,.76) 68%,rgba(15,43,68,.45) 100%),var(--page-photo) center 42%/cover no-repeat}
+#view[data-page="development"]{--page-photo:url("assets/images/development.webp")}
+#view[data-page="development"] .page-head{background:linear-gradient(90deg,#0f2b44 0%,rgba(15,43,68,.96) 35%,rgba(15,43,68,.76) 68%,rgba(15,43,68,.45) 100%),var(--page-photo) center 42%/cover no-repeat}
+#view[data-page="opportunities"]{--page-photo:url("assets/images/community.webp")}
+#view[data-page="opportunities"] .page-head{background:linear-gradient(90deg,#0f2b44 0%,rgba(15,43,68,.96) 35%,rgba(15,43,68,.76) 68%,rgba(15,43,68,.45) 100%),var(--page-photo) center 42%/cover no-repeat}
+#view[data-page="people-organisation"]{--page-photo:url("assets/images/collaboration.webp")}
+#view[data-page="people-organisation"] .page-head{background:linear-gradient(90deg,#0f2b44 0%,rgba(15,43,68,.96) 35%,rgba(15,43,68,.76) 68%,rgba(15,43,68,.45) 100%),var(--page-photo) center 42%/cover no-repeat}
+#view[data-page="beyond-engagement"]{--page-photo:url("assets/images/development.webp")}
+#view[data-page="beyond-engagement"] .page-head{background:linear-gradient(90deg,#0f2b44 0%,rgba(15,43,68,.96) 35%,rgba(15,43,68,.76) 68%,rgba(15,43,68,.45) 100%),var(--page-photo) center 42%/cover no-repeat}
+#view[data-page="leadership"]{--page-photo:url("assets/images/leadership.webp")}
+#view[data-page="leadership"] .page-head{background:linear-gradient(90deg,#0f2b44 0%,rgba(15,43,68,.96) 35%,rgba(15,43,68,.76) 68%,rgba(15,43,68,.45) 100%),var(--page-photo) center 42%/cover no-repeat}
+#view[data-page="insights"]{--page-photo:url("assets/images/conference.webp")}
+#view[data-page="insights"] .page-head{background:linear-gradient(90deg,#0f2b44 0%,rgba(15,43,68,.96) 35%,rgba(15,43,68,.76) 68%,rgba(15,43,68,.45) 100%),var(--page-photo) center 42%/cover no-repeat}
+#view[data-page="leading-through-complexity"]{--page-photo:url("assets/images/conference.webp")}
+#view[data-page="leading-through-complexity"] .page-head{background:linear-gradient(90deg,#0f2b44 0%,rgba(15,43,68,.96) 35%,rgba(15,43,68,.76) 68%,rgba(15,43,68,.45) 100%),var(--page-photo) center 42%/cover no-repeat}
+#view[data-page="services"]{--page-photo:url("assets/images/workshop.webp")}
+#view[data-page="services"] .page-head{background:linear-gradient(90deg,#0f2b44 0%,rgba(15,43,68,.96) 35%,rgba(15,43,68,.76) 68%,rgba(15,43,68,.45) 100%),var(--page-photo) center 42%/cover no-repeat}
+#view[data-page="business-enablement"]{--page-photo:url("assets/images/enablement.webp")}
+#view[data-page="business-enablement"] .page-head{background:linear-gradient(90deg,#0f2b44 0%,rgba(15,43,68,.96) 35%,rgba(15,43,68,.76) 68%,rgba(15,43,68,.45) 100%),var(--page-photo) center 42%/cover no-repeat}
+#view[data-page="strategic-solutions"]{--page-photo:url("assets/images/strategic.webp")}
+#view[data-page="strategic-solutions"] .page-head{background:linear-gradient(90deg,#0f2b44 0%,rgba(15,43,68,.96) 35%,rgba(15,43,68,.76) 68%,rgba(15,43,68,.45) 100%),var(--page-photo) center 42%/cover no-repeat}
+#view[data-page="digital-transformation"]{--page-photo:url("assets/images/digital.webp")}
+#view[data-page="digital-transformation"] .page-head{background:linear-gradient(90deg,#0f2b44 0%,rgba(15,43,68,.96) 35%,rgba(15,43,68,.76) 68%,rgba(15,43,68,.45) 100%),var(--page-photo) center 42%/cover no-repeat}
+#view[data-page="digital-ambition"]{--page-photo:url("assets/images/workshop.webp")}
+#view[data-page="digital-ambition"] .page-head{background:linear-gradient(90deg,#0f2b44 0%,rgba(15,43,68,.96) 35%,rgba(15,43,68,.76) 68%,rgba(15,43,68,.45) 100%),var(--page-photo) center 42%/cover no-repeat}
+#view[data-page="impact"]{--page-photo:url("assets/images/sustainability.webp")}
+#view[data-page="impact"] .page-head{background:linear-gradient(90deg,#0f2b44 0%,rgba(15,43,68,.96) 35%,rgba(15,43,68,.76) 68%,rgba(15,43,68,.45) 100%),var(--page-photo) center 42%/cover no-repeat}
+#view[data-page="sustainability"]{--page-photo:url("assets/images/sustainability.webp")}
+#view[data-page="sustainability"] .page-head{background:linear-gradient(90deg,#0f2b44 0%,rgba(15,43,68,.96) 35%,rgba(15,43,68,.76) 68%,rgba(15,43,68,.45) 100%),var(--page-photo) center 42%/cover no-repeat}
+#view[data-page="responsible-business"]{--page-photo:url("assets/images/responsibility.webp")}
+#view[data-page="responsible-business"] .page-head{background:linear-gradient(90deg,#0f2b44 0%,rgba(15,43,68,.96) 35%,rgba(15,43,68,.76) 68%,rgba(15,43,68,.45) 100%),var(--page-photo) center 42%/cover no-repeat}
+#view[data-page="community"]{--page-photo:url("assets/images/community.webp")}
+#view[data-page="community"] .page-head{background:linear-gradient(90deg,#0f2b44 0%,rgba(15,43,68,.96) 35%,rgba(15,43,68,.76) 68%,rgba(15,43,68,.45) 100%),var(--page-photo) center 42%/cover no-repeat}
+#view[data-page="values"]{--page-photo:url("assets/images/collaboration.webp")}
+#view[data-page="values"] .page-head{background:linear-gradient(90deg,#0f2b44 0%,rgba(15,43,68,.96) 35%,rgba(15,43,68,.76) 68%,rgba(15,43,68,.45) 100%),var(--page-photo) center 42%/cover no-repeat}
+#view[data-page="approach"]{--page-photo:url("assets/images/enablement.webp")}
+#view[data-page="approach"] .page-head{background:linear-gradient(90deg,#0f2b44 0%,rgba(15,43,68,.96) 35%,rgba(15,43,68,.76) 68%,rgba(15,43,68,.45) 100%),var(--page-photo) center 42%/cover no-repeat}
+#view[data-page="contact"]{--page-photo:url("assets/images/headquarters.webp")}
+#view[data-page="contact"] .page-head{background:linear-gradient(90deg,#0f2b44 0%,rgba(15,43,68,.96) 35%,rgba(15,43,68,.76) 68%,rgba(15,43,68,.45) 100%),var(--page-photo) center 42%/cover no-repeat}
