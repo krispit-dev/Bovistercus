@@ -49,6 +49,7 @@ menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')
 function render(){
  const route=location.hash.slice(1)||'home';
  if(route==='main')return;
+ view.dataset.page=route;
  if(route==='home'){
  view.innerHTML=home;
  document.querySelector('#home-services').innerHTML=serviceCards();

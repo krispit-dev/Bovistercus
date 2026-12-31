@@ -1,4 +1,4 @@
-# Bovistercus Group — v0.1.0
+# Bovistercus Group — v0.1.1
 
 Fictional corporate website for the Fleur van der Vink satire universe. Static HTML, CSS, JS and original SVG artwork; no dependencies, tracking, forms, or external services.
 
@@ -13,7 +13,12 @@ Home, About, Story, Leadership, Values, Services and four service details, Appro
 
 No invented client names, staff counts, commercial results or contact addresses. No application or contact data is collected. Fictional status is disclosed in the footer and legal page.
 
-Design: navy #0F2B44, petrol #0D5C5D, off-white #F7F5F0, warm gray #A79F94. Original SVG bull mark and architecture illustration; system sans and Georgia serif. Photography can be added later with appropriate licenses.
+Design: navy #0F2B44, petrol #0D5C5D, off-white #F7F5F0, warm gray #A79F94. Original SVG bull mark and architecture illustration; system sans and Georgia serif. Four AI-generated fictional corporate photographs are stored as optimized local WebP assets in assets/images.
 
 ## Verification
-Netlify deployment and browser/device testing not performed in this initial commit.
+Image assets validated as WebP and linked to existing routes. Netlify deployment and browser/device testing not yet performed for v0.1.1.
+
+## Changelog — v0.1.1 (2026-12-31)
+- Added strategy, collaboration, leadership and careers photography (1500 × 844 px each).
+- Integrated local images into the homepage, capability and insight cards, and relevant page headers with readable overlays.
+- Existing copy, navigation, branding and Netlify settings remain unchanged.
